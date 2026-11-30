@@ -15,14 +15,13 @@ const GetEvents = async () => {
 router.get('/menu', async (request, response) => {
     collection = await GetMenu();
     const menuRaw = await collection.find({}).toArray();
-    const menu = menuRaw.map(MapMenuItems);
+    const menu = menuRaw.map(({ name, description, price, image, _id }) => ({ name, description, price, image, _id }));
     response.send(menu);
 })
 
 router.get('/events', async (request, response) => {
     collection = await GetEvents();
-    const eventsRaw = await collection.find({}).toArray();
-    const events = eventsRaw.map(({ name, location, date, time }) => ({ name, location, date, time }));
+    const events = await collection.find({}).toArray();
     response.send(events);
 })
 
