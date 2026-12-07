@@ -13,7 +13,8 @@
 
     const { name, location, date, time } = await GetEvent();
     eventName.textContent = name;
-    eventLocation.textContent = location;
-    eventDate.textContent = date;
-    eventTime.textContent = time;
+    eventLocation.textContent = `Location: ${location}`;
+    eventDate.textContent = `Date: ${date}`;
+    eventTime.textContent = `Time: ${time}`;
+    document.title = `Intergalactic Grilled Cheese - ${name}`;
 })()

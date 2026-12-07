@@ -1,5 +1,9 @@
 body{
-    background-image: radial-gradient(circle, #F1FEFC, #83C7F4, #1B6AB6, #02176C);
+    background-image: url("https://i.pinimg.com/736x/0d/a9/a5/0da9a5f9054b0ec2297269a44809257d.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
@@ -26,6 +30,17 @@ body{
 
 #events{
     max-width: none;
+}
+
+#event-details{
+    max-width: max-content;
+    padding: 2rem;
+    padding-left: 10rem;
+    padding-right: 10rem;
+}
+
+#event-details p{
+    font-size: 1.2rem;
 }
 
 #menu{
